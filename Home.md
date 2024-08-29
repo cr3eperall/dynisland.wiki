@@ -1,3 +1,3 @@
-# Configuration
+# [Configuration](https://github.com/cr3eperall/dynisland/wiki/Configuration)
 
-# Styling
+# [Styling](https://github.com/cr3eperall/dynisland/wiki/Styling)
