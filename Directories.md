@@ -1,4 +1,4 @@
-# Config directory
+## Config directory
 
 ```
 $XDG_CONFIG_DIR/       # usually ~/.config
@@ -10,7 +10,8 @@ $XDG_CONFIG_DIR/       # usually ~/.config
 │  ├─ dynisland.scss   # scss file
 ```
 
-# Runtime directory
+## Runtime directory
+
 ```
 $XDG_RUNTIME_DIR/     # usually /run/user/1000
 ├─ dynisland.log      # log file if dynisland is started in daemon mode
