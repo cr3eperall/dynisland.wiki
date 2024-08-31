@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Get more logs verbosity
 
 `RUST_LOG` can be `trace`, `debug`, `info`, `warn` or `error`, for more information, see [env_logger](https://docs.rs/env_logger/latest/env_logger/#enabling-logging)
