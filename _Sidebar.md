@@ -1,0 +1,9 @@
+# Configuration
+- [Configuration](https://github.com/cr3eperall/dynisland/wiki/Configuration)
+- [Directory structure](https://github.com/cr3eperall/dynisland/wiki/Directories)
+
+# CSS
+- [Dynamic css classes](https://github.com/cr3eperall/dynisland/wiki/Styling)
+
+# Troubleshooting
+- [Troubleshooting](https://github.com/cr3eperall/dynisland/wiki/Troubleshooting)
