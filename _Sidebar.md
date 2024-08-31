@@ -7,3 +7,6 @@
 
 # Troubleshooting
 - [Troubleshooting](https://github.com/cr3eperall/dynisland/wiki/Troubleshooting)
+
+# Modules
+- [Modules](https://github.com/cr3eperall/dynisland/wiki/Modules)
