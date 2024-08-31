@@ -1,5 +1,3 @@
-# [Configuration](https://github.com/cr3eperall/dynisland/wiki/Configuration)
+# Welcome to the dynisland wiki.
 
-# [Styling](https://github.com/cr3eperall/dynisland/wiki/Styling)
-
-# [Troubleshooting](https://github.com/cr3eperall/dynisland/wiki/Troubleshooting)
+Details about how dynisland works can be found in the sidebar
