@@ -1,6 +1,8 @@
-# Configuration
-
 ## Config structure with defaults
+
+> [!NOTE]
+> This is just an example configuration file with comments.  
+> You should use `dynisland default-config` to create the configuration file and to check for new config options.
 
 ```ron
 Config(
