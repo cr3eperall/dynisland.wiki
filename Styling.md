@@ -1,6 +1,5 @@
-# Styling
 
-To view the css classes use the gtk debugger(`dynisland inspector`)
+To view the normal css classes use the gtk debugger(`dynisland inspector`)
 
 ## Classes that get added/removed at runtime
 
