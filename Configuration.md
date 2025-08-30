@@ -6,7 +6,14 @@
 
 ```ron
 Config(
-  loaded_modules: ["all"],
+  // loaded_modules: ["all"], // you can use all to activate all modules
+  loaded_modules: [ // or define the single modules that you want to use
+ // "SystrayModule",
+    "MusicModule",
+    "ScriptModule",
+ // "PowerModule",
+    "ClockModule",
+  ],
   layout: "SimpleLayout",
   general_style_config: (
     minimal_height: 40, // minimum height for the activities, this is the forced height for minimal and compact mode
